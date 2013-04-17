@@ -2,6 +2,34 @@ MyFacebook Connect comes with 19 settings you can adjust dependently on your nee
 
 This document contains all the settings MyFacebook Connect is shipped with, commented and explained one-by-one with tips and tricks you can use to enrich your experience with the plugin.
 
+# Using an image instead of a button
+
+MyFacebook Connect edits your *header_welcomeblock_guest* template adding a link next to the normal **Register** button. Clicking on it causes the login/registration process to begin, but since it's just a normal link, you can place it anywhere and place anything inside it.
+
+If you want to use an image instead of a sad link, you can. Simply follow these steps:
+
+### 1. Download the image
+
+Save to your computer whatever Facebook login image you want. I'd recommend using the following:
+
+![](http://f.cl.ly/items/2R3C47062C2Q1e1N2t1W/facebookbutton.png)
+
+It has been created by **Chris Wallace** from *365psd.com*.
+
+Lastly, upload the image to your /images folder.
+
+### 2. Edit the template
+
+Open your **header_welcomeblock_guest** template and find:
+
+```<a href="{$mybb->settings['bburl']}/myfbconnect.php?action=fblogin">{$lang->myfbconnect_login}</a>```
+
+Replace ```{$lang->myfbconnect_login}``` with the following code:
+
+```<img src="/images/imagename.extension" />```
+
+Replace ```imagename.extension``` with whatever you have named the image and you're done.
+
 # Configuration options
 ## 1. Master Switch
 
