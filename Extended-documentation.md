@@ -128,10 +128,52 @@ This switcher toggles another field.
 
 ![](http://img545.imageshack.us/img545/8022/schermata042456400alle2.png)
 
-This field is toggled by the Sync location option and is required to work properly. It contains the Location Custom Profile Field ID that you can obtain watching your Custom Profile Fields page.
+This field is toggled by the Sync biography option and is required to work properly. It contains the Biography Custom Profile Field ID that you can obtain watching your Custom Profile Fields page.
 
 If this field is left blank, or the field doesn't exists in the database, it won't work (but no errors will be generated and the plugin will continue with the synchronization without any ugly PHP feedback).
 
-Make sure you fill it with the right ID. By default it's set to **1**, which is the ID of the Location field MyBB uses by default.
+Make sure you fill it with the right ID. By default it's set to **2**, which is the ID of the Biography field MyBB uses by default.
+
+## 11. Sync First and Last Name
+
+![](http://img94.imageshack.us/img94/8022/schermata042456400alle2.png)
+
+Enable this option to let your users choose to sync or not their names and last names, together. Obviously, only if present into their Facebook or with permissions granted.
+
+This switcher toggles another field.
+
+### 11.1 First and Last Name Custom Profile Field ID
+
+![](http://img13.imageshack.us/img13/8022/schermata042456400alle2.png)
+
+This field is toggled by the Sync First and Last name option and is required to work properly. It contains the First and Last Name Custom Profile Field ID that you can obtain watching your Custom Profile Fields page.
+
+Since MyBB doesn't come with a First and Last Name Custom Profile Field by default, if you want to use this sync option you have to create one Custom Profile Field with specifications similar to the Location one. Its ID will be used to insert the data coming from Facebook during every synchronization.
+
+If this field is left blank, or the field doesn't exists in the database, it won't work (but no errors will be generated and the plugin will continue with the synchronization without any ugly PHP feedback).
+
+Make sure you fill it with the right ID. By default it's void, because MyBB doesn't come with it by default.
+
+## 12. Sync sex
+
+![](http://img838.imageshack.us/img838/8022/schermata042456400alle2.png)
+
+Enable this option to let your users choose to sync or not sex. Obviously, only if present into their Facebook or with permissions granted.
+
+Due to the dynamic nature of this Custom Profile Field (its values vary from board to board), this option **doesn't work properly** at the moment. If you enable it, the corresponding field will be filled with static italian values.
+
+This behavior is still under investigation and a patch is in development stages.
+
+This switcher toggles another field.
+
+### 12.1 Sex Custom Profile Field ID
+
+![](http://img826.imageshack.us/img826/8022/schermata042456400alle2.png)
+
+This field is toggled by the Sync sex option and is required to work properly. It contains the Sex Custom Profile Field ID that you can obtain watching your Custom Profile Fields page.
+
+If this field is left blank, or the field doesn't exists in the database, it won't work (but no errors will be generated and the plugin will continue with the synchronization without any ugly PHP feedback).
+
+Make sure you fill it with the right ID. By default it's set to **3**, which is the ID of the Sex field MyBB uses by default.
 
 [1]: https://github.com/Shade-/MyFacebook-Connect/wiki/How-to-install
