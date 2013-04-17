@@ -46,8 +46,4 @@ Copy them into your ACP.
 
 And you're done. Now you can use MyFacebook Connect to login and register through Facebook!
 
-## Extra. Fast and 2Step registration
-
-MyFacebook Connect comes with 2 different types of registration. Both of them are great, but you have to choose unfortunately. **WORK IN PROGRESS**
-
 [1]: https://developers.facebook.com/apps
