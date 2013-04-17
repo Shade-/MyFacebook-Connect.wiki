@@ -90,6 +90,8 @@ This category contains all the options which controls the *synchronization*, aka
 
 Users are in fact able to choose what infos to share with their Facebook account. Avatar, cover (if Profile Picture plugin is installed), birthday, location, sex, biography, first name and last name are all the available kind of data which can be turned on and off as you may like.
 
+At every login, their infos are fetched and inserted with a synchronization. In almost all cases, at every login and every time the user updates his settings from his Control Panel all selected infos are fetched and inserted into the database, overwriting old data. This leads into a dynamic and ever up-to-date connection between MyBB and Facebook.
+
 Avatar and cover are merged into one setting which can't be controlled from the ACP. They can only be controlled within the UCP at the moment.
 
 ## 8. Sync birthday
