@@ -49,4 +49,4 @@ And you're done. Now you can use MyFacebook Connect to login and register throug
 At this point you can read the [extended documentation][2] to enrich your experience with MyFacebook Connect.
 
 [1]: https://developers.facebook.com/apps
-[2]: https://github.com/Shade-/MyFacebook-Connect/wiki/How-to-configure
+[2]: https://github.com/Shade-/MyFacebook-Connect/wiki/Extended-documentation
