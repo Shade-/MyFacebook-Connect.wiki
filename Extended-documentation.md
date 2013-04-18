@@ -18,7 +18,7 @@ MyFacebook Connect edits the `header_welcomeblock_guest` template. It adds the f
 &mdash; <a href="{$mybb->settings['bburl']}/myfbconnect.php?action=fblogin">{$lang->myfbconnect_login}</a>
 ```
 
-You might place the `myfbconnect.php?action=fblogin` link whenever you want in your templates. When the user clicks on it, it the login/registration process will immediately start up.
+You might place the `myfbconnect.php?action=fblogin` link wherever you want in your templates. When the user clicks on it, it the login/registration process will immediately start up.
 
 # Using an image instead of a button
 
