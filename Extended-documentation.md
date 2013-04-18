@@ -2,6 +2,24 @@ MyFacebook Connect comes with 19 settings you can adjust dependently on your nee
 
 This document contains all the settings MyFacebook Connect is shipped with, commented and explained one-by-one with tips and tricks you can use to enrich your experience with the plugin.
 
+# Plugin overview
+
+> **Version** 1.0  
+> **Adds templates** Yes (6)  
+> **Edits templates** Yes (1)  
+> **Edits core files** No
+
+## Template edits
+### header_welcomeblock_guest
+
+MyFacebook Connect edits the `header_welcomeblock_guest` template. It adds the following piece of code:
+
+```
+&mdash; <a href="{$mybb->settings['bburl']}/myfbconnect.php?action=fblogin">{$lang->myfbconnect_login}</a>
+```
+
+You might place the `myfbconnect.php?action=fblogin` link whenever you want in your templates. When the user clicks on it, it the login/registration process will immediately start up.
+
 # Using an image instead of a button
 
 MyFacebook Connect edits your *header_welcomeblock_guest* template adding a link next to the normal **Register** button. Clicking on it causes the login/registration process to begin, but since it's just a normal link, you can place it anywhere and place anything inside it.
@@ -20,15 +38,19 @@ Lastly, upload the image to your /images folder.
 
 ### 2. Edit the template
 
-Open your **header_welcomeblock_guest** template and find:
+Open your `header_welcomeblock_guest` template and find:
 
-```<a href="{$mybb->settings['bburl']}/myfbconnect.php?action=fblogin">{$lang->myfbconnect_login}</a>```
+```
+<a href="{$mybb->settings['bburl']}/myfbconnect.php?action=fblogin">{$lang->myfbconnect_login}</a>
+```
 
-Replace ```{$lang->myfbconnect_login}``` with the following code:
+Replace `{$lang->myfbconnect_login}` with the following code:
 
-```<img src="/images/imagename.extension" />```
+```
+<img src="/images/imagename.extension" />
+```
 
-Replace ```imagename.extension``` with whatever you have named the image and you're done.
+Replace `imagename.extension` with whatever you have named the image and you're done.
 
 # Configuration options
 ## 1. Master Switch
