@@ -35,7 +35,7 @@ Replace ```imagename.extension``` with whatever you have named the image and you
 
 ![](http://img856.imageshack.us/img856/8022/schermata042456400alle2.png)
 
-This is the main options which controls everything. Disabling it means totally deactivating the plugin. Everything will refuse to work and every attempt to login with Facebook will "fail" (the user will be simply redirected to your Homepage).
+This is the main option which controls everything. Disabling it means totally deactivating the plugin. Everything will refuse to work and every attempt to login with Facebook will "fail" (the user will be simply redirected to your Homepage).
 
 This is very useful if you want to temporary disable the plugin without uninstalling it.
 
