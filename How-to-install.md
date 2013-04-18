@@ -1,6 +1,12 @@
+## Requirements
+
+* MyBB, of course. MyFacebook Connect works only with 1.6.x MyBB installations.
+* [PluginLibrary][3], a set of useful functions for MyBB which lets MyFacebook Connect install on your board
+* 10 minutes of your time
+
 ## 1. Create a Facebook application
 
-MyFacebook Connect requires 10 minutes of your time to be configured. First of all you have to create a Facebook application with some basic configuration options filled in.
+First of all you have to create a Facebook application with some basic configuration options filled in.
 
 Open [this link][1] and click on **Create app**. Fill it with the name and namespace you want, usually your board or project's name.
 
@@ -50,3 +56,4 @@ At this point you can read the [extended documentation][2] to enrich your experi
 
 [1]: https://developers.facebook.com/apps
 [2]: https://github.com/Shade-/MyFacebook-Connect/wiki/Extended-documentation
+[3]: https://github.com/frostschutz/PluginLibrary
