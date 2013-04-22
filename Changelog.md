@@ -1,3 +1,11 @@
+## 1.0.2
+
+* Fixed a critical bug with certain servers without SSL support.
+* Fixed a bug which didn't let global.php evaluate certain templates when watching the Registration page.
+* Added a small image displayed in the User Control Panel menu before Facebook integration link.
+* Fixed a bug which didn't displayed the correct error while registering without an active access token from Facebook.
+* Dramatically improved performances of the login process if you already have an active and valid token. The login process won't pass through Facebook (sending headers 2 times) if so, saving at least 1 second and an half.
+
 ## 1.0.1
 
 * Fixed a typo in a setting check which wouldn't let you login in certain situations.
