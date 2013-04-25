@@ -5,6 +5,8 @@
 * Added a small image displayed in the User Control Panel menu before Facebook integration link.
 * Fixed a bug which didn't displayed the correct error while registering without an active access token from Facebook.
 * Dramatically improved performances of the login process if you already have an active and valid token. The login process won't pass through Facebook (sending headers 2 times) if so, saving at least 1 second and an half.
+* Fixed a critical bug when registering and synchronizing with Facebook, causing a SQL error to be thrown.
+* Added Who's Online List support.
 
 ## 1.0.1
 
