@@ -4,6 +4,7 @@ MyFacebook Connect makes use of the same methods MyBB uses in the core to regist
 
 * [MyTwitter Connect](https://github.com/Shade-/MyTwitter-Connect)
 * [No Special Characters in Usernames](http://mybbhacks.zingaburga.com/showthread.php?tid=261)
+* [MyAlerts](http://github.com/euantor/MyAlerts)
 
 # Incompatible plugins
 
