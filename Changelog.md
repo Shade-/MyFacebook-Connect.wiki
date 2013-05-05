@@ -1,3 +1,9 @@
+## 1.0.2.1
+
+* Fixed a low risk SQL Injection vulnerability which would throw a SQL error in certain circumstances.
+* Removed the online presence check as it wasn't working properly. Users can now logout from Facebook and if they want to log in your board they must revalidate their access token logging in to Facebook again.
+* Added compatibility with certain third party plugins.
+
 ## 1.0.2
 
 * Fixed a critical bug with certain servers without SSL support.
