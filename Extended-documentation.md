@@ -4,7 +4,7 @@ This document contains all the settings MyFacebook Connect is shipped with, comm
 
 # Plugin overview
 
-> **Version** 1.0.2  
+> **Version** 1.0.3  
 > **Adds templates** Yes (6)  
 > **Edits templates** Yes (1)  
 > **Edits core files** No
@@ -105,19 +105,29 @@ This option is kinda useless at the moment. If enabled, will cause the system to
 
 This will be supported in the next version of MyFacebook Connect although it causes the registration process to be a bit more slowly because of the exchanged data needed to post something. Leave it disabled for the moment.
 
-## 7. Send PM upon registration
+## 7. Allow only validated users
+
+![](http://imageshack.us/a/img713/8022/schermata042456400alle2.png)
+
+> **Version added** 1.0.3  
+
+Enabling this option will let your board be free of bots by allowing only verified Facebook accounts to register. Verified accounts are those Facebook users who have verified that they are humans by sending a code to their phones and entering it on Facebook.
+
+This option is disabled by default.
+
+## 8. Send PM upon registration
 
 ![](http://imageshack.us/a/img543/8022/schermata042456400alle2.png)
 
 Enabling this option will cause 3 other options to appear. Enabling it, you are able to send a PM to the newly registered users who decide to use MyFacebook Connect to login.
 
-### 7.1 PM subject
+### 8.1 PM subject
 
 ![](http://imageshack.us/a/img22/8022/schermata042456400alle2.png)
 
 This is the subject of the PM which will be sent to the user. By default is set to "New password", but you can change it to whatever you like.
 
-### 7.2 PM message
+### 8.2 PM message
 
 ![](http://imageshack.us/a/img14/8022/schermata042456400alle2.png)
 
@@ -128,7 +138,7 @@ This is the message of the PM which will be sent to the user. By default contain
 
 You can change the text to whatever you want, but make sure you include at least the {password} variable which is the main aim of why the PM is being sent.
 
-### 7.3 PM sender
+### 8.3 PM sender
 
 ![](http://imageshack.us/a/img705/8022/schermata042456400alle2.png)
 
@@ -144,13 +154,13 @@ At every login, their infos are fetched and inserted with a synchronization. In 
 
 Avatar and cover are merged into one setting which can't be controlled from the ACP. They can only be controlled within the UCP at the moment.
 
-## 8. Sync birthday
+## 9. Sync birthday
 
 ![](http://imageshack.us/a/img203/8022/schermata042456400alle2.png)
 
 Enable this option to let your users choose to sync or not birthday. Obviously, only if present into their Facebook or with permissions granted.
 
-## 9. Sync location
+## 10. Sync location
 
 ![](http://imageshack.us/a/img189/8022/schermata042456400alle2.png)
 
@@ -158,7 +168,7 @@ Enable this option to let your users choose to sync or not location. Obviously, 
 
 This switcher toggles another field.
 
-### 9.1 Location Custom Profile Field ID
+### 10.1 Location Custom Profile Field ID
 
 ![](http://img12.imageshack.us/img12/8022/schermata042456400alle2.png)
 
@@ -168,7 +178,7 @@ If this field is left blank, or the field doesn't exists in the database, it won
 
 Make sure you fill it with the right ID. By default it's set to **1**, which is the ID of the Location field MyBB uses by default.
 
-## 10. Sync biography
+## 11. Sync biography
 
 ![](http://img820.imageshack.us/img820/8022/schermata042456400alle2.png)
 
@@ -176,7 +186,7 @@ Enable this option to let your users choose to sync or not biography. Obviously,
 
 This switcher toggles another field.
 
-### 10.1 Biography Custom Profile Field ID
+### 11.1 Biography Custom Profile Field ID
 
 ![](http://img545.imageshack.us/img545/8022/schermata042456400alle2.png)
 
@@ -186,7 +196,7 @@ If this field is left blank, or the field doesn't exists in the database, it won
 
 Make sure you fill it with the right ID. By default it's set to **2**, which is the ID of the Biography field MyBB uses by default.
 
-## 11. Sync First and Last Name
+## 12. Sync First and Last Name
 
 ![](http://img94.imageshack.us/img94/8022/schermata042456400alle2.png)
 
@@ -194,7 +204,7 @@ Enable this option to let your users choose to sync or not their names and last 
 
 This switcher toggles another field.
 
-### 11.1 First and Last Name Custom Profile Field ID
+### 12.1 First and Last Name Custom Profile Field ID
 
 ![](http://img13.imageshack.us/img13/8022/schermata042456400alle2.png)
 
@@ -206,7 +216,7 @@ If this field is left blank, or the field doesn't exists in the database, it won
 
 Make sure you fill it with the right ID. By default it's void, because MyBB doesn't come with it by default.
 
-## 12. Sync sex
+## 13. Sync sex
 
 ![](http://img838.imageshack.us/img838/8022/schermata042456400alle2.png)
 
@@ -218,7 +228,7 @@ This behavior is still under investigation and a patch is in development stages.
 
 This switcher toggles another field.
 
-### 12.1 Sex Custom Profile Field ID
+### 13.1 Sex Custom Profile Field ID
 
 ![](http://img826.imageshack.us/img826/8022/schermata042456400alle2.png)
 
