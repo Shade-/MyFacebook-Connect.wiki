@@ -107,7 +107,7 @@ This will be supported in the next version of MyFacebook Connect although it cau
 
 ## 7. Allow only validated users
 
-![](http://imageshack.us/a/img713/8022/schermata042456400alle2.png)
+![](http://f.cl.ly/items/0x0t2U0L1Z1W3L0Z382B/Schermata%2005-2456442%20alle%2015.45.26.png)
 
 > **Version added** 1.0.3  
 
