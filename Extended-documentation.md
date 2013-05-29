@@ -180,7 +180,7 @@ Make sure you fill it with the right ID. By default it's set to **1**, which is 
 
 ## 11. Sync biography
 
-![](http://img820.imageshack.us/img820/8022/schermata042456400alle2.png)
+![](http://f.cl.ly/items/1v3P380K0I3G2x3v3M35/Schermata%2005-2456442%20alle%2015.50.02.png)
 
 Enable this option to let your users choose to sync or not biography. Obviously, only if present into their Facebook or with permissions granted.
 
