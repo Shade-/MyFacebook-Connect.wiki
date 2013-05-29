@@ -1,3 +1,9 @@
+## 1.0.3
+
+* Added a new setting and feature: you're now able to choose whether to allow only verified Facebook users to register to prevent bots and spam or not.
+* New error handling system with exceptions printed on screen instead of being hidden.
+* Fixed some minor issues with language files and with errors.
+
 ## 1.0.2.1
 
 * Fixed a low risk SQL Injection vulnerability which would throw a SQL error in certain circumstances.
