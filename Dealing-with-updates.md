@@ -2,7 +2,7 @@ MyFacebook Connect has been built with a simple, yet powerful upgrading system. 
 
 # How it works and how to upgrade
 
-Every time a new version comes out, either minor or major, if there are noticeable changes you will be notified and asked to run an upgrade script within your Admin Control Panel.
+Every time a new version comes out, either minor or major you will be notified and asked to run an upgrade script within your Admin Control Panel.
 
 At every release, all you have to do is **upload all the files, overwriting old ones, to your board's server** and **open any Admin Control Panel page**. A message will appear straight after the header which will ask you to update the plugin, if there are some changes to perform. If there aren't, uploading the files will be the only thing to do in order to upgrade from older versions of the plugin.
 
