@@ -2,7 +2,7 @@
 
 * MyBB, of course. MyFacebook Connect works only with 1.6.x MyBB installations.
 * [PluginLibrary][3], a set of useful functions for MyBB which lets MyFacebook Connect install on your board
-* [cURL][http://en.wikipedia.org/wiki/CURL] operating on your server. HTTPS protocol support **must** be enabled
+* [cURL](http://en.wikipedia.org/wiki/CURL) operating on your server. HTTPS protocol support **must** be enabled
 * 10 minutes of your time
 
 ## 1. Create a Facebook application
