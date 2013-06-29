@@ -1,4 +1,4 @@
-==MyFacebook Connect Documentation==
+# MyFacebook Connect Documentation
 
 MyFacebook Connect is the ultimate plugin to boost up your MyBB installation with the addition of social integration alongside with [MyTwitter Connect](https://github.com/Shade-/MyTwitter-Connect). It's currently the only free plugin for MyBB that works on the latest version which lets your users login and register using Facebook.
 
