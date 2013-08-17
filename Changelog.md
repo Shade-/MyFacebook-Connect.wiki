@@ -1,3 +1,14 @@
+## 1.1
+
+* Added an option to the ACP to have control over avatar and cover syncing
+* Definitely fixed the error handling system that displayed the entire FacebookAPIException to every user when declining permissions, including the App secret and key leading to a small lack of security
+* Added the ability to unlink your account from your Facebook's one clicking a button in your UCP
+* Fixed the "session already started" PHP warning that caused the generation of a warning in your error.log file whenever an user logged in or registered
+* Fixed a bug when linking the account from the UCP if verified only option was set to on
+* Dropped Italian language in the core, English becomes the only officially supported language
+* Fixed other minor bugs
+* Minor code improvements
+
 ## 1.0.3
 
 * Added a new setting and feature: you're now able to choose whether to allow only verified Facebook users to register to prevent bots and spam or not.
