@@ -1,3 +1,10 @@
+## 1.1.1
+
+* When an already registered user wants to link his Facebook account to his MyBB one, he's inserted in the usergroup chosen in the ACP, if any is provided
+* Fixed a rare SQL error thrown when there weren't any sync option enabled in the ACP (thanks CptChaosNL)
+* Cached a template I've forgot to cache in 1.1
+* Minor improvements in the code
+
 ## 1.1
 
 * Added an option to the ACP to have control over avatar and cover syncing
