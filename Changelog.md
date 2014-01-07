@@ -1,3 +1,18 @@
+## 2.0
+
+* First major update
+* Rewritten the entire code with an Object Oriented approach, less space, more speed
+* Optimized many parts of both login and registration processes
+* Enhanced the email matching functionality
+* Many queries have been eliminated, using already available data where possible
+* Facebook API updated to the latest version (3.2.2)
+* Ob_flush()ing before starting the session in Facebook API as content might be outputted before, leading to annoying PHP warnings (thanks Amplified)
+* Joining or leaving a usergroup has become simpler, more secure and more complete than before, with additional usergroups support: the engine will check for the existing usergroup and additional groups to know how and if joining/leaving the specified usergroup is safe or not
+* Introduced a posting functionality fired both when an user registers and/or links his account to Facebook
+* Dropped "request posting permissions" option due to the new feature explained above (btw, permissions are asked if that option is set to on)
+* Added a simple Admin CP module with a basic file check (to know if files are uploaded correctly, mostly used to debug and help if something's wrong)
+* Other improvements in the code
+
 ## 1.1.1
 
 * When an already registered user wants to link his Facebook account to his MyBB one, he's inserted in the usergroup chosen in the ACP, if any is provided
