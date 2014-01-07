@@ -6,11 +6,14 @@
 * Enhanced the email matching functionality
 * Many queries have been eliminated, using already available data where possible
 * Facebook API updated to the latest version (3.2.2)
-* Ob_flush()ing before starting the session in Facebook API as content might be outputted before, leading to annoying PHP warnings (thanks Amplified)
-* Joining or leaving a usergroup has become simpler, more secure and more complete than before, with additional usergroups support: the engine will check for the existing usergroup and additional groups to know how and if joining/leaving the specified usergroup is safe or not
+* Addressed an issue ob_flush()ing before starting the session in Facebook API as content might be outputted before, leading to annoying PHP warnings (thanks Amplified)
+* Joining or leaving a usergroup has become simpler, more secure and more complete than before, with additional usergroups support: the engine will check for the existing usergroup and additional groups to know how and if joining/leaving the specified usergroup is safe or not, also recovering eventually corrupted/malformed strings in such fields
 * Introduced a posting functionality fired both when an user registers and/or links his account to Facebook
 * Dropped "request posting permissions" option due to the new feature explained above (btw, permissions are asked if that option is set to on)
 * Added a simple Admin CP module with a basic file check (to know if files are uploaded correctly, mostly used to debug and help if something's wrong)
+* Kicked in full sex syncing support with localizable language strings
+* Settings regarding Usergroup and Custom Profile Fields can now be changed without manually checking for their IDs. Selectboxes replace the previous textfields
+* Settings language strings have been changed and are now displayed live as you modify them, exploiting MyBB's core behavior. Before you had to manually update the setting to change their description, now you need just to edit the language strings
 * Other improvements in the code
 
 ## 1.1.1
