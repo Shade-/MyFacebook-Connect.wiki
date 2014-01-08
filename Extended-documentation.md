@@ -4,7 +4,7 @@ This document contains all the settings MyFacebook Connect is shipped with, comm
 
 # Plugin overview
 
-> **Version** 1.1  
+> **Version** 2.0  
 > **Adds templates** Yes (6)  
 > **Edits templates** Yes (1)  
 > **Edits core files** No
@@ -91,7 +91,7 @@ This feature lets you post a message onto the user's wall when he registers or l
 
 This switcher toggles another field.
 
-## 6.1 Custom post message
+### 6.1 Custom post message
 
 > **Version added** 2.0
 
