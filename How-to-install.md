@@ -2,7 +2,7 @@
 
 * MyBB, of course. MyFacebook Connect works only with 1.6.x MyBB installations.
 * [PluginLibrary][3], a set of useful functions for MyBB which lets MyFacebook Connect install on your board
-* [cURL](http://en.wikipedia.org/wiki/CURL) operating on your server. HTTPS protocol support **must** be enabled
+* [cURL](http://en.wikipedia.org/wiki/CURL) operating on your server. [Https protocol](http://unitstep.net/blog/2009/05/05/using-curl-in-php-to-access-https-ssltls-protected-sites/) support **must** be included in your cURL version, but usually it is (only very old cURL versions don't have this)
 * 10 minutes of your time
 
 ## 1. Set up the Facebook Application
@@ -39,8 +39,6 @@ Now it's time to edit some funny stuff. CLick on **Settings** in the left menu a
 ![](http://i.share.pho.to/b717f488_o.png)
 
 Fill in just the **Site URL** with your board's URL **without** the final index.php. A trailing slash can be placed but is not necessary. Leave blank the **Mobile Site URL** field. Press **Save changes**.
-
-![](http://i.share.pho.to/d55907c7_o.png)
 
 ### 3. Adjust settings
 
