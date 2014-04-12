@@ -13,57 +13,59 @@ First of all you need to create a Facebook application with some basic configura
 
 Open [this link][1] and click on the **Apps** dropdown. 
 
-![](http://i.share.pho.to/ad36e771_o.png)
+![](http://i.share.pho.to/17c3b152_o.png)
 
 Choose **Create a New App**: a popup will kick in asking you for a bunch of initial options.
 
-![](http://i.share.pho.to/fa5569a6_o.png)
+![](http://i.share.pho.to/fd25e26d_o.png)
 
 The name will be available to the public when authenticating, while the namespace is just a unique identifier used by Facebook. Fill them with whatever you want, select the category of your board, and continue.
 
-You will be asked to fill a CAPTCHA.
+You will be asked to fill in a security check.
 
-![](http://i.share.pho.to/979703f7_o.png)
+![](http://i.share.pho.to/12af5dcc_o.png)
 
-Your Application should look like this:
+Your Application should look like this in the upcoming screenview:
 
-![](http://i.share.pho.to/ae7d3cc7_o.png)
+![](http://i.share.pho.to/de3f563b_o.png)
+
+As you can see, that green dot is empty (which means your app isn't ready to work).
 
 ### 2. Activate the Login with Facebook platform
 
-Now it's time to edit some funny stuff. Click on **Add platform** and select **Web** in the upcoming popup.
+Now it's time to edit some funny stuff. CLick on **Settings** in the left menu and click on **Add platform** and select **Website** in the upcoming popup.
 
-![](http://i.share.pho.to/d564d3d4_o.png)
-![](http://i.share.pho.to/0ae6b73f_o.png)
+![](http://i.share.pho.to/b37a013c_o.png)
+![](http://i.share.pho.to/b717f488_o.png)
 
-Fill in just the Site URL with your board's URL **without** the final index.php. A trailing slash can be placed but is not necessary.
+Fill in just the **Site URL** with your board's URL **without** the final index.php. A trailing slash can be placed but is not necessary. Leave blank the **Mobile Site URL** field. Press **Save changes**.
 
 ![](http://i.share.pho.to/d55907c7_o.png)
 
 ### 3. Adjust settings
 
-Click on **Settings** on the left menu and in the **Basic** panel fill the fields as follows:
+Click on **Settings** in the left menu and in the **Basic** panel fill the fields as follows:
 
 > **Display name:** what you want  
 > **Namespace:** what you want  
 > **Contact Email:** what you want  
-> **App Domains:** your fully qualified website domain (eg.: www.example.com)
+> **App Domains:** your fully qualified website domain (eg.: www.example.com). http:// **is not** necessary
 
-![](http://i.share.pho.to/c05d06eb_o.png)
+Once you have saved the changes with the button **Save changes**, as usual, click on the **Advanced** panel and scroll down until you find the OAuth area. Set up the On/Off inputs as shown in the picture below:
 
-Once saved, click on the **Advanced** panel and scroll down until the OAuth zone. Set up the On/Off inputs as shown in the picture below:
+![](http://i.share.pho.to/0c66d169_o.png)
 
-![](http://i.share.pho.to/ea67453a_o.png)
-
-The redirect URIs field is not required but should be filled in with your fully qualified domain name (as you have entered some steps before). This adds an extra layer of security for your application when authenticating and exchanging data. Other options might be adjusted as you may like. Save.
+The redirect URIs field is not required but should be filled with your fully qualified domain name (as you have entered in a couple of steps above). This adds an extra layer of security for your application when authenticating and exchanging data. Other options might be adjusted as you may like. Remember to **save**.
 
 ### 4. Enable the Application
 
-*Last but not least*, open the **Status & Review** panel from the left menu and enable the application by switching the On/Off button at the top ("Do you want to make this app and all its live features available to the general public?" YES!).
+*Last but not least*, open the **Status & Review** panel from the left menu and enable the application by switching the On/Off button at the top ("Do you want to make this app and all its live features available to the general public?" Holy jesus YES!).
+
+![](http://i.share.pho.to/3e9da35c_o.png)
 
 ## 2. Upload files
 
-Download all the files provided either on GitHub or on the official Mods Site package and **upload them to your MyBB root**. All of them are required for the plugin to work, so be sure to upload them keeping the same structure they are ordered in the package. Every file must be placed inside the correct folder for the plugin in order to work.
+Download all the files provided either on GitHub or on the official Mods Site package and **upload them to your MyBB root**, which is likely where you have put all the MyBB files (easier to say, the folder where the file **global.php** is in). All of them are required for MyFacebook Connect to work flawlessy, so be sure to upload them keeping the same structure they are ordered in the package (if one file is in /inc/plugins/, that file must be put in that folder. Use a FTP client and drag&drop all the downloaded files in your MyBB's root, so you will stop begging for help because you haven't put all the files in the correct folders). Needless to say at this point, but I will remind it (some people are really dumb or can't understand english properly): **every file must be placed inside the correct folder for the plugin in order to work**.
 
 ## 3. Install the plugin
 
