@@ -13,21 +13,21 @@ First of all you need to create a Facebook application with some basic configura
 
 Open [this link][1] and click on the **Apps** dropdown. 
 
-![](http://imgur.com/96lgfdd)
+![](http://i.imgur.com/96lgfdd.png)
 
 Choose **Create a New App**: a popup will kick in asking you for a bunch of initial options.
 
-![](http://imgur.com/z7CFAor)
+![](http://i.imgur.com/z7CFAor.png)
 
 The name will be available to the public when authenticating, while the namespace is just a unique identifier used by Facebook. Fill them with whatever you want, select the category of your board, and continue.
 
 You will be asked to fill in a security check.
 
-![](http://imgur.com/aDAARc5)
+![](http://i.imgur.com/aDAARc5.png)
 
 Your Application should look like this in the upcoming screenview:
 
-![](http://imgur.com/149MnQl)
+![](http://i.imgur.com/149MnQl.png)
 
 As you can see, that green dot is empty (which means your app isn't ready to work).
 
@@ -35,8 +35,8 @@ As you can see, that green dot is empty (which means your app isn't ready to wor
 
 Now it's time to edit some funny stuff. CLick on **Settings** in the left menu and click on **Add platform** and select **Website** in the upcoming popup.
 
-![](http://imgur.com/RI0KuM4)
-![](http://imgur.com/6gqKH7c)
+![](http://i.imgur.com/RI0KuM4.png)
+![](http://i.imgur.com/6gqKH7c.png)
 
 Fill in just the **Site URL** with your board's URL **without** the final index.php. A trailing slash can be placed but is not necessary. Leave blank the **Mobile Site URL** field. Press **Save changes**.
 
@@ -51,7 +51,7 @@ Click on **Settings** in the left menu and in the **Basic** panel fill the field
 
 Once you have saved the changes with the button **Save changes**, as usual, click on the **Advanced** panel and scroll down until you find the OAuth area. Set up the On/Off inputs as shown in the picture below:
 
-![](http://imgur.com/20SwmIz)
+![](http://i.imgur.com/20SwmIz.png)
 
 The redirect URIs field is not required but should be filled with your fully qualified domain name (as you have entered in a couple of steps above). This adds an extra layer of security for your application when authenticating and exchanging data. Other options might be adjusted as you may like. Remember to **save**.
 
@@ -59,7 +59,7 @@ The redirect URIs field is not required but should be filled with your fully qua
 
 *Last but not least*, open the **Status & Review** panel from the left menu and enable the application by switching the On/Off button at the top ("Do you want to make this app and all its live features available to the general public?" Holy jesus YES!).
 
-![](http://imgur.com/LHwfLZs)
+![](http://i.imgur.com/LHwfLZs.png)
 
 ## 2. Upload files
 
