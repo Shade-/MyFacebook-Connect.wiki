@@ -13,21 +13,21 @@ First of all you need to create a Facebook application with some basic configura
 
 Open [this link][1] and click on the **Apps** dropdown. 
 
-![](http://i.share.pho.to/17c3b152_o.png)
+![](http://imgur.com/96lgfdd)
 
 Choose **Create a New App**: a popup will kick in asking you for a bunch of initial options.
 
-![](http://i.share.pho.to/fd25e26d_o.png)
+![](http://imgur.com/z7CFAor)
 
 The name will be available to the public when authenticating, while the namespace is just a unique identifier used by Facebook. Fill them with whatever you want, select the category of your board, and continue.
 
 You will be asked to fill in a security check.
 
-![](http://i.share.pho.to/12af5dcc_o.png)
+![](http://imgur.com/aDAARc5)
 
 Your Application should look like this in the upcoming screenview:
 
-![](http://i.share.pho.to/de3f563b_o.png)
+![](http://imgur.com/149MnQl)
 
 As you can see, that green dot is empty (which means your app isn't ready to work).
 
@@ -35,8 +35,8 @@ As you can see, that green dot is empty (which means your app isn't ready to wor
 
 Now it's time to edit some funny stuff. CLick on **Settings** in the left menu and click on **Add platform** and select **Website** in the upcoming popup.
 
-![](http://i.share.pho.to/b37a013c_o.png)
-![](http://i.share.pho.to/b717f488_o.png)
+![](http://imgur.com/RI0KuM4)
+![](http://imgur.com/6gqKH7c)
 
 Fill in just the **Site URL** with your board's URL **without** the final index.php. A trailing slash can be placed but is not necessary. Leave blank the **Mobile Site URL** field. Press **Save changes**.
 
@@ -51,7 +51,7 @@ Click on **Settings** in the left menu and in the **Basic** panel fill the field
 
 Once you have saved the changes with the button **Save changes**, as usual, click on the **Advanced** panel and scroll down until you find the OAuth area. Set up the On/Off inputs as shown in the picture below:
 
-![](http://i.share.pho.to/0c66d169_o.png)
+![](http://imgur.com/20SwmIz)
 
 The redirect URIs field is not required but should be filled with your fully qualified domain name (as you have entered in a couple of steps above). This adds an extra layer of security for your application when authenticating and exchanging data. Other options might be adjusted as you may like. Remember to **save**.
 
@@ -59,7 +59,7 @@ The redirect URIs field is not required but should be filled with your fully qua
 
 *Last but not least*, open the **Status & Review** panel from the left menu and enable the application by switching the On/Off button at the top ("Do you want to make this app and all its live features available to the general public?" Holy jesus YES!).
 
-![](http://i.share.pho.to/3e9da35c_o.png)
+![](http://imgur.com/LHwfLZs)
 
 ## 2. Upload files
 
