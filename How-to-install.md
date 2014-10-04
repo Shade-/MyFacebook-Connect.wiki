@@ -1,6 +1,6 @@
 ## Requirements
 
-* MyBB, of course. MyFacebook Connect works only with 1.6.x MyBB installations.
+* MyBB, of course. MyFacebook Connect works only with 1.6 and 1.8 MyBB installations.
 * [PluginLibrary][3], a set of useful functions for MyBB which lets MyFacebook Connect install on your board
 * [cURL](http://en.wikipedia.org/wiki/CURL) operating on your server. [Https protocol](http://unitstep.net/blog/2009/05/05/using-curl-in-php-to-access-https-ssltls-protected-sites/) support **must** be included in your cURL version, but usually it is (only very old cURL versions don't have this)
 * 10 minutes of your time
