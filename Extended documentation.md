@@ -4,7 +4,7 @@ This document contains all the settings MyFacebook Connect is shipped with, comm
 
 # Plugin overview
 
-> **Version** 2.0.1  
+> **Version** 2.1  
 > **Adds templates** Yes (6)  
 > **Edits templates** Yes (1)  
 > **Edits core files** No
