@@ -2,8 +2,12 @@
 
 * MyBB, of course. MyFacebook Connect works only with 1.6 and 1.8 MyBB installations.
 * [PluginLibrary][3], a set of useful functions for MyBB which lets MyFacebook Connect install on your board
-* [cURL](http://en.wikipedia.org/wiki/CURL) operating on your server. [Https protocol](http://unitstep.net/blog/2009/05/05/using-curl-in-php-to-access-https-ssltls-protected-sites/) support **must** be included in your cURL version, but usually it is (only very old cURL versions don't have this)
+* [cURL](http://en.wikipedia.org/wiki/CURL) operating on your server. [Https protocol](http://unitstep.net/blog/2009/05/05/using-curl-in-php-to-access-https-ssltls-protected-sites/) support **must** be included in your cURL version. Also, port 443 **must** be open to allow outgoing connections with SSL authorities, like Facebook requires. **This requirement is often the cause of the plugin's misfunctions**.
 * 10 minutes of your time
+
+## Check for port 443
+
+At the moment MyFacebook Connect **is not** equipped with a port check, but it will be in the near future. You do need port 443 to be open in order for this plugin to work, so if you encounter odd problems like expired tokens which don't let you use the plugin, you might relate to this note. Open your 443 port, or ask your host to open it for you.
 
 ## 1. Set up the Facebook Application
 
