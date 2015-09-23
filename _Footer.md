@@ -1,1 +1,1 @@
-Shade plugins © 2013-2014
+Shade plugins © 2013-2015
