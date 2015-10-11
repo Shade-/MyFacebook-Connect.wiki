@@ -7,7 +7,7 @@
 
 ## Check for port 443
 
-At the moment MyFacebook Connect **is not** equipped with a port check, but it will be in the near future. You do need port 443 to be open in order for this plugin to work, so if you encounter odd problems like expired tokens which don't let you use the plugin, you might relate to this note. Open your 443 port, or ask your host to open it for you.
+At the moment MyFacebook Connect **is** equipped with a port check. You do need port 443 to be open in order for this plugin to work: a notice will be fired if the connection test returns false. You can still install the plugin by clicking on the dedicated install button which appears in the notice, but if you encounter odd problems like expired tokens which don't let you use the plugin, you might relate to this note. Open your server's 443 port, or ask your host to open it for you.
 
 ## 1. Set up the Facebook Application
 
