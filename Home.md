@@ -5,4 +5,3 @@ MyFacebook Connect is the ultimate plugin to boost up your MyBB installation wit
 This is the official documentation with all the info you need to install, configure and use MyFacebook Connect correctly.
 
 
-Edit: Where is the installation Instructions?
