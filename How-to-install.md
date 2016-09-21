@@ -1,1 +1,1 @@
-# Moved to [MyBBoost](http://www.mybboost.com/thread-documentation)
+# --- Moved to [MyBBoost](http://www.mybboost.com/thread-documentation) ---
